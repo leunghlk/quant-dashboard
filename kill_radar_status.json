@@ -3,8 +3,8 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 1471,
-  "red": 1098
+  "yel": 1472,
+  "red": 1099
  },
  "reasons": [
   "HY OAS 3.77（5日 +0.25）"
@@ -611,7 +611,7 @@
   }
  ],
  "context": {
-  "vix": 23.81,
+  "vix": 23.26,
   "tnx": 4.936,
   "move": 95.3,
   "oas": 3.77,
@@ -629,7 +629,7 @@
   ],
   "name_fails": []
  },
- "as_of": "11-30 16:01 HKT",
- "updated": 1796025714378,
+ "as_of": "11-30 16:32 HKT",
+ "updated": 1796027524058,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
