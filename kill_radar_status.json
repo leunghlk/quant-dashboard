@@ -3,10 +3,11 @@
  "level": "YEL",
  "level_since": null,
  "streak": {
-  "yel": 1529,
+  "yel": 1530,
   "red": 1113
  },
  "reasons": [
+  "10y 5.00 水平閘 Y",
   "HY OAS 3.68（5日 -0.08）"
  ],
  "legs": {
@@ -24,9 +25,9 @@
   },
   "C": {
    "name": "10y 水平",
-   "val": "4.92",
+   "val": "5.00",
    "thr": "≥5.00🟡/≥5.15🔴/<4.95解除",
-   "state": "off",
+   "state": "Y",
    "detail": "MOVE 94"
   },
   "D": {
@@ -611,8 +612,8 @@
   }
  ],
  "context": {
-  "vix": 20.67,
-  "tnx": 4.923,
+  "vix": 20.96,
+  "tnx": 5.0,
   "move": 94.4,
   "oas": 3.68,
   "blood": 0,
@@ -629,7 +630,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-01 21:11 HKT",
- "updated": 1796130694620,
+ "as_of": "12-01 21:41 HKT",
+ "updated": 1796132504648,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
