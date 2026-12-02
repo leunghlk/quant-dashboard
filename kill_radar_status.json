@@ -1,13 +1,12 @@
 {
  "version": 2,
- "level": "RED",
+ "level": "YEL",
  "level_since": null,
  "streak": {
-  "yel": 1553,
+  "yel": 1554,
   "red": 1114
  },
  "reasons": [
-  "新深20 8 隻：CRWV,DELL,LITE,MRVL,MU,SMCI,VRT,WOLF",
   "10y 5.05 水平閘 Y",
   "HY OAS 3.60（5日 -0.03）"
  ],
@@ -20,9 +19,9 @@
   },
   "B": {
    "name": "新深20",
-   "val": "8 隻（現 deep20 15）",
+   "val": "0 隻（現 deep20 15）",
    "thr": "≥3🟡/≥6🔴",
-   "state": "R"
+   "state": "off"
   },
   "C": {
    "name": "10y 水平",
@@ -631,7 +630,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-02 09:15 HKT",
- "updated": 1796174139027,
+ "as_of": "12-02 09:45 HKT",
+ "updated": 1796175948605,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
