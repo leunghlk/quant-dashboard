@@ -3,11 +3,12 @@
  "level": "YEL",
  "level_since": null,
  "streak": {
-  "yel": 1723,
+  "yel": 1724,
   "red": 1138
  },
  "reasons": [
-  "10y 5.02 水平閘 Y"
+  "10y 5.02 水平閘 Y",
+  "HY OAS 3.48（5日 -0.29）"
  ],
  "legs": {
   "A": {
@@ -28,6 +29,12 @@
    "thr": "≥5.00🟡/≥5.15🔴/<4.95解除",
    "state": "Y",
    "detail": "MOVE 90"
+  },
+  "D": {
+   "name": "HY OAS",
+   "val": "3.48（5日 -0.29，2026-12-03）",
+   "thr": "≥3.20 或 5日 +15bp🔴",
+   "state": "Y"
   },
   "E": {
    "name": "POW/QQQ",
@@ -52,13 +59,13 @@
  "tailwind": {
   "c1": false,
   "c2": false,
-  "c3": false,
-  "n": 0,
-  "detail": "n/a",
-  "c3_mode": "off",
+  "c3": true,
+  "n": 1,
+  "detail": "oas_offpeak -29bp",
+  "c3_mode": "oas",
   "crwv_px": 47.94,
   "crwv_sma20": 48.9,
-  "oas_offpeak_bp": null
+  "oas_offpeak_bp": -29
  },
  "vuln_top": [
   {
@@ -608,7 +615,7 @@
   "vix": 21.67,
   "tnx": 5.022,
   "move": 90.4,
-  "oas": null,
+  "oas": 3.48,
   "blood": 0,
   "deep20": 8,
   "stale_names": [
@@ -623,7 +630,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-05 22:55 HKT",
- "updated": 1796482549191,
+ "as_of": "12-05 23:25 HKT",
+ "updated": 1796484359465,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
