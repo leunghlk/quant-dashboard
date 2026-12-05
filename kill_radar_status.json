@@ -3,7 +3,7 @@
  "level": "YEL",
  "level_since": null,
  "streak": {
-  "yel": 1697,
+  "yel": 1698,
   "red": 1135
  },
  "reasons": [
@@ -74,7 +74,7 @@
    "beta": 4.35,
    "vol": 1.73,
    "mcap": 51.0,
-   "corr": 17.55,
+   "corr": 17.57,
    "debt": 9.7,
    "hold": null
   },
@@ -84,7 +84,7 @@
    "beta": 3.84,
    "vol": 1.58,
    "mcap": 38.0,
-   "corr": 16.95,
+   "corr": 16.98,
    "debt": 77.6,
    "hold": null
   },
@@ -94,18 +94,8 @@
    "beta": 3.85,
    "vol": 1.46,
    "mcap": 49.0,
-   "corr": 18.07,
+   "corr": 18.08,
    "debt": 7.2,
-   "hold": null
-  },
-  {
-   "t": "AMKR",
-   "score": 5,
-   "beta": 3.17,
-   "vol": 1.19,
-   "mcap": 11.0,
-   "corr": 18.34,
-   "debt": 14.3,
    "hold": null
   },
   {
@@ -114,7 +104,7 @@
    "beta": 3.46,
    "vol": 1.33,
    "mcap": 1.0,
-   "corr": 16.61,
+   "corr": 16.62,
    "debt": 131.0,
    "hold": null
   },
@@ -124,7 +114,7 @@
    "beta": 4.61,
    "vol": 1.6,
    "mcap": 52.0,
-   "corr": 18.11,
+   "corr": 18.07,
    "debt": 0.0,
    "hold": null
   },
@@ -134,7 +124,7 @@
    "beta": 2.77,
    "vol": 1.03,
    "mcap": 23.0,
-   "corr": 16.08,
+   "corr": 16.06,
    "debt": 38.0,
    "hold": null
   },
@@ -144,7 +134,7 @@
    "beta": 3.63,
    "vol": 1.34,
    "mcap": 301.0,
-   "corr": 18.15,
+   "corr": 18.17,
    "debt": 10.5,
    "hold": null
   },
@@ -154,7 +144,7 @@
    "beta": 2.53,
    "vol": 0.93,
    "mcap": 42.0,
-   "corr": 17.89,
+   "corr": 17.86,
    "debt": 5.6,
    "hold": null
   },
@@ -166,6 +156,16 @@
    "mcap": 54.0,
    "corr": 18.37,
    "debt": 0.5,
+   "hold": null
+  },
+  {
+   "t": "GLW",
+   "score": 4,
+   "beta": 3.09,
+   "vol": 1.1,
+   "mcap": 119.0,
+   "corr": 18.58,
+   "debt": 7.9,
    "hold": null
   }
  ],
@@ -227,13 +227,13 @@
   },
   {
    "t": "META",
-   "last": 627.510009765625,
+   "last": null,
    "chg1d": null,
-   "dd20": -0.031575477047645406,
+   "dd20": null,
    "blood": false,
    "deep20": false,
-   "stale": true,
-   "score": 1,
+   "stale": false,
+   "score": 0,
    "hold": null
   },
   {
@@ -414,13 +414,13 @@
   },
   {
    "t": "AMKR",
-   "last": 36.2400016784668,
+   "last": null,
    "chg1d": null,
-   "dd20": -0.0488188154893936,
+   "dd20": null,
    "blood": false,
    "deep20": false,
-   "stale": true,
-   "score": 5,
+   "stale": false,
+   "score": 2,
    "hold": null
   },
   {
@@ -624,13 +624,16 @@
    "AAPL",
    "AMZN",
    "GOOGL",
-   "META",
    "AVGO",
-   "AMD"
+   "AMD",
+   "MRVL"
   ],
-  "name_fails": []
+  "name_fails": [
+   "META",
+   "AMKR"
+  ]
  },
- "as_of": "12-05 09:51 HKT",
- "updated": 1796435464935,
+ "as_of": "12-05 10:21 HKT",
+ "updated": 1796437283046,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
