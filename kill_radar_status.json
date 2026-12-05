@@ -3,12 +3,11 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 1699,
-  "red": 1136
+  "yel": 1700,
+  "red": 1137
  },
  "reasons": [
   "單名血 18 隻 chg1d≤−6%（worst CRWV -12.2%）",
-  "新深20 4 隻：AMD,CRDO,CRWV,ORCL",
   "10y 5.02 水平閘 Y",
   "HY OAS 3.48（5日 -0.29）"
  ],
@@ -21,9 +20,9 @@
   },
   "B": {
    "name": "新深20",
-   "val": "4 隻（現 deep20 8）",
+   "val": "0 隻（現 deep20 8）",
    "thr": "≥3🟡/≥6🔴",
-   "state": "Y"
+   "state": "off"
   },
   "C": {
    "name": "10y 水平",
@@ -623,7 +622,7 @@
   "stale_names": [],
   "name_fails": []
  },
- "as_of": "12-05 10:51 HKT",
- "updated": 1796439095086,
+ "as_of": "12-05 11:21 HKT",
+ "updated": 1796440905154,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
