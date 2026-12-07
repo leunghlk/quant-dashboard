@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 08:15:30 HKT",
+ "generated_at": "2026-12-07 08:15:31 HKT",
  "light": "YELLOW",
  "state": "CALM",
  "yellow_flags": [
@@ -125,10 +125,10 @@
  ],
  "pool_radar": {
   "pool_n": 141,
-  "evaluated": 140,
+  "evaluated": 139,
   "mode": "freshyahoo",
   "asof": "2026-12-04",
-  "lit_n": 87,
+  "lit_n": 86,
   "lit": [
    {
     "sym": "AAOI",
@@ -860,17 +860,6 @@
     "last": "2026-12-04"
    },
    {
-    "sym": "SITM",
-    "beta63": 4.18,
-    "vol63": 1.05,
-    "mom_turn": false,
-    "conds": [
-     "beta",
-     "vol"
-    ],
-    "last": "2026-12-04"
-   },
-   {
     "sym": "SMCI",
     "beta63": 4.69,
     "vol63": 0.84,
@@ -1068,8 +1057,9 @@
   "suspect": [],
   "stale_n": 0,
   "stale": [],
-  "missing_n": 1,
+  "missing_n": 2,
   "missing": [
+   "SITM",
    "ATKR"
   ],
   "note": "any_mine 係狀態旗（base rate 59%）唔係 trigger；用途＝naked 資格開關＋m2x_lit 止蝕。數據可疑=63日窗內有單日|move|>45%，多數係 split 裂數，唔入亮名"
