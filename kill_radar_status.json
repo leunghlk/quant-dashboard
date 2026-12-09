@@ -3,7 +3,7 @@
  "level": "YEL",
  "level_since": null,
  "streak": {
-  "yel": 1889,
+  "yel": 1890,
   "red": 1162
  },
  "reasons": [
@@ -19,7 +19,7 @@
   },
   "B": {
    "name": "新深20",
-   "val": "1 隻（現 deep20 12）",
+   "val": "0 隻（現 deep20 12）",
    "thr": "≥3🟡/≥6🔴",
    "state": "off"
   },
@@ -74,7 +74,7 @@
    "beta": 4.45,
    "vol": 1.64,
    "mcap": 51.0,
-   "corr": 17.45,
+   "corr": 17.5,
    "debt": 9.7,
    "hold": null
   },
@@ -84,7 +84,7 @@
    "beta": 3.92,
    "vol": 1.59,
    "mcap": 38.0,
-   "corr": 17.28,
+   "corr": 17.4,
    "debt": 77.6,
    "hold": null
   },
@@ -94,7 +94,7 @@
    "beta": 3.81,
    "vol": 1.25,
    "mcap": 49.0,
-   "corr": 17.8,
+   "corr": 17.84,
    "debt": 7.2,
    "hold": null
   },
@@ -104,7 +104,7 @@
    "beta": 3.17,
    "vol": 1.06,
    "mcap": 11.0,
-   "corr": 18.15,
+   "corr": 18.25,
    "debt": 14.3,
    "hold": null
   },
@@ -114,7 +114,7 @@
    "beta": 3.45,
    "vol": 1.1,
    "mcap": 1.0,
-   "corr": 17.0,
+   "corr": 16.9,
    "debt": 131.0,
    "hold": null
   },
@@ -124,7 +124,7 @@
    "beta": 4.58,
    "vol": 1.38,
    "mcap": 52.0,
-   "corr": 17.66,
+   "corr": 17.83,
    "debt": 0.0,
    "hold": null
   },
@@ -134,7 +134,7 @@
    "beta": 2.7,
    "vol": 0.99,
    "mcap": 23.0,
-   "corr": 16.43,
+   "corr": 16.54,
    "debt": 38.0,
    "hold": null
   },
@@ -144,7 +144,7 @@
    "beta": 3.53,
    "vol": 1.24,
    "mcap": 301.0,
-   "corr": 18.11,
+   "corr": 18.28,
    "debt": 10.5,
    "hold": null
   },
@@ -154,7 +154,7 @@
    "beta": 2.53,
    "vol": 0.79,
    "mcap": 42.0,
-   "corr": 17.54,
+   "corr": 17.63,
    "debt": 5.6,
    "hold": null
   },
@@ -164,7 +164,7 @@
    "beta": 3.26,
    "vol": 1.0,
    "mcap": 54.0,
-   "corr": 18.53,
+   "corr": 18.57,
    "debt": 0.5,
    "hold": null
   }
@@ -480,13 +480,13 @@
   },
   {
    "t": "CRDO",
-   "last": 94.98999786376953,
-   "chg1d": null,
-   "dd20": -0.3282653602729382,
+   "last": 90.8499984741211,
+   "chg1d": -0.0435835296636794,
+   "dd20": -0.3575419268696035,
    "blood": false,
    "deep20": true,
-   "stale": true,
-   "score": 2,
+   "stale": false,
+   "score": 4,
    "hold": null
   },
   {
@@ -618,12 +618,10 @@
   "oas": 3.63,
   "blood": 0,
   "deep20": 12,
-  "stale_names": [
-   "CRDO"
-  ],
+  "stale_names": [],
   "name_fails": []
  },
- "as_of": "12-09 10:24 HKT",
- "updated": 1796783052303,
+ "as_of": "12-09 10:54 HKT",
+ "updated": 1796784861702,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
