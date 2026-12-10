@@ -3,8 +3,8 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 1977,
-  "red": 1173
+  "yel": 1978,
+  "red": 1174
  },
  "reasons": [
   "單名血 17 隻 chg1d≤−6%（worst NBIS -9.9%）",
@@ -621,7 +621,7 @@
   "stale_names": [],
   "name_fails": []
  },
- "as_of": "12-11 06:38 HKT",
- "updated": 1796942339514,
+ "as_of": "12-11 07:09 HKT",
+ "updated": 1796944149536,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
