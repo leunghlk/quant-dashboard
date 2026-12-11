@@ -3,11 +3,11 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 2007,
-  "red": 1203
+  "yel": 2008,
+  "red": 1204
  },
  "reasons": [
-  "HY OAS 3.65（5日 +0.17）"
+  "HY OAS 3.76（5日 +0.28）"
  ],
  "legs": {
   "A": {
@@ -24,14 +24,14 @@
   },
   "C": {
    "name": "10y 水平",
-   "val": "4.91",
+   "val": "4.90",
    "thr": "≥5.00🟡/≥5.15🔴/<4.95解除",
    "state": "off",
    "detail": "MOVE 86"
   },
   "D": {
    "name": "HY OAS",
-   "val": "3.65（5日 +0.17，2026-12-09）",
+   "val": "3.76（5日 +0.28，2026-12-10）",
    "thr": "≥3.20 或 5日 +15bp🔴",
    "state": "R"
   },
@@ -58,13 +58,13 @@
  "tailwind": {
   "c1": false,
   "c2": false,
-  "c3": true,
-  "n": 1,
-  "detail": "oas_offpeak -12bp",
-  "c3_mode": "oas",
+  "c3": false,
+  "n": 0,
+  "detail": "oas_offpeak -1bp",
+  "c3_mode": "off",
   "crwv_px": 43.93,
   "crwv_sma20": 47.7,
-  "oas_offpeak_bp": -12
+  "oas_offpeak_bp": -1
  },
  "vuln_top": [
   {
@@ -611,10 +611,10 @@
   }
  ],
  "context": {
-  "vix": 25.76,
-  "tnx": 4.907,
+  "vix": 26.09,
+  "tnx": 4.899,
   "move": 86.1,
-  "oas": 3.65,
+  "oas": 3.76,
   "blood": 0,
   "deep20": 16,
   "stale_names": [
@@ -629,7 +629,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-11 21:43 HKT",
- "updated": 1796996631432,
+ "as_of": "12-11 22:14 HKT",
+ "updated": 1796998442427,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
