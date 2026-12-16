@@ -3,11 +3,10 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 2221,
-  "red": 1417
+  "yel": 2222,
+  "red": 1418
  },
  "reasons": [
-  "新深20 4 隻：ORCL,SMCI,SNDK,WOLF",
   "HY OAS 3.85（5日 +0.22）"
  ],
  "legs": {
@@ -19,9 +18,9 @@
   },
   "B": {
    "name": "新深20",
-   "val": "4 隻（現 deep20 12）",
+   "val": "0 隻（現 deep20 12）",
    "thr": "≥3🟡/≥6🔴",
-   "state": "Y"
+   "state": "off"
   },
   "C": {
    "name": "10y 水平",
@@ -630,7 +629,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-16 09:17 HKT",
- "updated": 1797383869991,
+ "as_of": "12-16 09:47 HKT",
+ "updated": 1797385679757,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
