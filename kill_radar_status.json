@@ -3,8 +3,8 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 2228,
-  "red": 1424
+  "yel": 2229,
+  "red": 1425
  },
  "reasons": [
   "HY OAS 3.85（5日 +0.22）"
@@ -27,7 +27,7 @@
    "val": "4.84",
    "thr": "≥5.00🟡/≥5.15🔴/<4.95解除",
    "state": "off",
-   "detail": "MOVE 93"
+   "detail": "MOVE 92"
   },
   "D": {
    "name": "HY OAS",
@@ -613,7 +613,7 @@
  "context": {
   "vix": 25.4,
   "tnx": 4.839,
-  "move": 92.6,
+  "move": 92.4,
   "oas": 3.85,
   "blood": 0,
   "deep20": 12,
@@ -629,7 +629,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-16 12:48 HKT",
- "updated": 1797396534603,
+ "as_of": "12-16 13:19 HKT",
+ "updated": 1797398344375,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
