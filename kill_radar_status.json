@@ -3,11 +3,10 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 2269,
-  "red": 1465
+  "yel": 2270,
+  "red": 1466
  },
  "reasons": [
-  "新深20 6 隻：AMD,AMKR,BE,CRWV,DELL,NBIS",
   "HY OAS 3.91（5日 +0.31）"
  ],
  "legs": {
@@ -19,9 +18,9 @@
   },
   "B": {
    "name": "新深20",
-   "val": "6 隻（現 deep20 9）",
+   "val": "0 隻（現 deep20 9）",
    "thr": "≥3🟡/≥6🔴",
-   "state": "R"
+   "state": "off"
   },
   "C": {
    "name": "10y 水平",
@@ -630,7 +629,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-17 09:25 HKT",
- "updated": 1797470725022,
+ "as_of": "12-17 09:55 HKT",
+ "updated": 1797472535851,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
