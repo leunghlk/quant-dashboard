@@ -3,8 +3,8 @@
  "level": "RED",
  "level_since": null,
  "streak": {
-  "yel": 2326,
-  "red": 1522
+  "yel": 2327,
+  "red": 1523
  },
  "reasons": [
   "HY OAS 3.89（5日 +0.24）"
@@ -18,7 +18,7 @@
   },
   "B": {
    "name": "新深20",
-   "val": "0 隻（現 deep20 2）",
+   "val": "0 隻（現 deep20 0）",
    "thr": "≥3🟡/≥6🔴",
    "state": "off"
   },
@@ -27,7 +27,7 @@
    "val": "4.97",
    "thr": "≥5.00🟡/≥5.15🔴/<4.95解除",
    "state": "off",
-   "detail": "MOVE 87"
+   "detail": "MOVE 88"
   },
   "D": {
    "name": "HY OAS",
@@ -37,19 +37,19 @@
   },
   "E": {
    "name": "POW/QQQ",
-   "val": "ratio 0.715（20d低 0.661，緩衝 +8.1%）",
+   "val": "ratio 0.72（20d低 0.661，緩衝 +8.9%）",
    "thr": "破20d低🟡／40d新低🔴／👑主trigger",
    "state": "off",
-   "ratio": 0.715,
+   "ratio": 0.72,
    "lo20": 0.661,
    "lo40": 0.625,
-   "buf20": 8.1,
-   "buf40": 14.4,
+   "buf20": 8.9,
+   "buf40": 15.2,
    "detail": ""
   },
   "F": {
    "name": "credit 錨",
-   "val": "CRWV 47.2 vs sma20 45.7（上）｜ORCL CDS 人手錨 227bp 09-25",
+   "val": "CRWV 51.6 vs sma20 45.9（上）｜ORCL CDS 人手錨 227bp 09-25",
    "thr": "顯示不評分（真數要 FINRA token）",
    "state": "note"
   }
@@ -58,22 +58,42 @@
  "tailwind": {
   "c1": false,
   "c2": false,
-  "c3": true,
-  "n": 1,
-  "detail": "crwv_reclaim",
-  "c3_mode": "reclaim",
-  "crwv_px": 47.16,
-  "crwv_sma20": 45.66,
+  "c3": false,
+  "n": 0,
+  "detail": "oas_offpeak -2bp",
+  "c3_mode": "off",
+  "crwv_px": 51.61,
+  "crwv_sma20": 45.85,
   "oas_offpeak_bp": -2
  },
  "vuln_top": [
+  {
+   "t": "NBIS",
+   "score": 5,
+   "beta": 4.18,
+   "vol": 1.53,
+   "mcap": 51.0,
+   "corr": 17.84,
+   "debt": 9.7,
+   "hold": null
+  },
+  {
+   "t": "CRWV",
+   "score": 5,
+   "beta": 3.8,
+   "vol": 1.45,
+   "mcap": 38.0,
+   "corr": 17.61,
+   "debt": 77.6,
+   "hold": null
+  },
   {
    "t": "COHR",
    "score": 5,
    "beta": 3.58,
    "vol": 1.21,
    "mcap": 49.0,
-   "corr": 12.12,
+   "corr": 17.26,
    "debt": 7.2,
    "hold": null
   },
@@ -83,28 +103,28 @@
    "beta": 3.07,
    "vol": 1.06,
    "mcap": 11.0,
-   "corr": 11.58,
+   "corr": 18.49,
    "debt": 14.3,
    "hold": null
   },
   {
-   "t": "NBIS",
-   "score": 4,
-   "beta": 0.26,
-   "vol": 1.49,
-   "mcap": 51.0,
-   "corr": 9.85,
-   "debt": 9.7,
+   "t": "WOLF",
+   "score": 5,
+   "beta": 3.88,
+   "vol": 1.77,
+   "mcap": 1.0,
+   "corr": 14.51,
+   "debt": 131.0,
    "hold": null
   },
   {
-   "t": "CRWV",
+   "t": "ALAB",
    "score": 4,
-   "beta": 0.88,
-   "vol": 1.42,
-   "mcap": 38.0,
-   "corr": 12.84,
-   "debt": 77.6,
+   "beta": 4.28,
+   "vol": 1.5,
+   "mcap": 52.0,
+   "corr": 18.32,
+   "debt": 0.0,
    "hold": null
   },
   {
@@ -113,8 +133,18 @@
    "beta": 2.65,
    "vol": 1.01,
    "mcap": 23.0,
-   "corr": 12.56,
+   "corr": 17.41,
    "debt": 38.0,
+   "hold": null
+  },
+  {
+   "t": "DELL",
+   "score": 4,
+   "beta": 3.39,
+   "vol": 1.24,
+   "mcap": 301.0,
+   "corr": 17.42,
+   "debt": 10.5,
    "hold": null
   },
   {
@@ -123,7 +153,7 @@
    "beta": 2.51,
    "vol": 0.92,
    "mcap": 42.0,
-   "corr": 11.36,
+   "corr": 17.9,
    "debt": 5.6,
    "hold": null
   },
@@ -133,38 +163,8 @@
    "beta": 3.2,
    "vol": 1.07,
    "mcap": 54.0,
-   "corr": 11.9,
+   "corr": 18.19,
    "debt": 0.5,
-   "hold": null
-  },
-  {
-   "t": "INTC",
-   "score": 4,
-   "beta": 3.08,
-   "vol": 1.02,
-   "mcap": 501.0,
-   "corr": 11.2,
-   "debt": 9.3,
-   "hold": null
-  },
-  {
-   "t": "TSEM",
-   "score": 4,
-   "beta": 3.57,
-   "vol": 1.25,
-   "mcap": 24.0,
-   "corr": 11.87,
-   "debt": 0.7,
-   "hold": null
-  },
-  {
-   "t": "WOLF",
-   "score": 4,
-   "beta": 0.22,
-   "vol": 1.2,
-   "mcap": 1.0,
-   "corr": 9.09,
-   "debt": 131.0,
    "hold": null
   }
  ],
@@ -226,9 +226,9 @@
   },
   {
    "t": "META",
-   "last": 677.9099731445312,
+   "last": 703.7999877929688,
    "chg1d": null,
-   "dd20": -0.013719634158480987,
+   "dd20": 0.0,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -270,24 +270,24 @@
   },
   {
    "t": "BE",
-   "last": 192.02000427246094,
+   "last": 212.2100067138672,
    "chg1d": null,
-   "dd20": -0.1549159262350842,
-   "blood": false,
-   "deep20": false,
-   "stale": true,
-   "score": 2,
-   "hold": null
-  },
-  {
-   "t": "ALAB",
-   "last": 207.41000366210938,
-   "chg1d": null,
-   "dd20": -0.08359474226076424,
+   "dd20": -0.06605930123315351,
    "blood": false,
    "deep20": false,
    "stale": true,
    "score": 3,
+   "hold": null
+  },
+  {
+   "t": "ALAB",
+   "last": 237.80999755859375,
+   "chg1d": null,
+   "dd20": 0.0,
+   "blood": false,
+   "deep20": false,
+   "stale": true,
+   "score": 4,
    "hold": null
   },
   {
@@ -303,24 +303,24 @@
   },
   {
    "t": "NBIS",
-   "last": 93.4000015258789,
+   "last": 102.33999633789062,
    "chg1d": null,
-   "dd20": -0.18676532201326468,
+   "dd20": -0.1089247044182532,
    "blood": false,
    "deep20": false,
    "stale": true,
-   "score": 4,
+   "score": 5,
    "hold": null
   },
   {
    "t": "CRWV",
-   "last": 47.15999984741211,
+   "last": 51.61000061035156,
    "chg1d": null,
-   "dd20": -0.1365799932324392,
+   "dd20": -0.055107989388408773,
    "blood": false,
    "deep20": false,
    "stale": true,
-   "score": 4,
+   "score": 5,
    "hold": null
   },
   {
@@ -336,9 +336,9 @@
   },
   {
    "t": "VRT",
-   "last": 181.1300048828125,
+   "last": 190.3300018310547,
    "chg1d": null,
-   "dd20": -0.11876028607891942,
+   "dd20": -0.07400015545346572,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -358,13 +358,13 @@
   },
   {
    "t": "DELL",
-   "last": 322.70001220703125,
+   "last": 349.760009765625,
    "chg1d": null,
-   "dd20": -0.142165935217195,
+   "dd20": -0.0702322915214868,
    "blood": false,
    "deep20": false,
    "stale": true,
-   "score": 3,
+   "score": 4,
    "hold": null
   },
   {
@@ -479,31 +479,9 @@
   },
   {
    "t": "CRDO",
-   "last": 92.62999725341797,
+   "last": 107.13999938964844,
    "chg1d": null,
-   "dd20": -0.25268253703872634,
-   "blood": false,
-   "deep20": true,
-   "stale": true,
-   "score": 3,
-   "hold": null
-  },
-  {
-   "t": "AAOI",
-   "last": 33.25,
-   "chg1d": null,
-   "dd20": -0.26470590220203016,
-   "blood": false,
-   "deep20": true,
-   "stale": true,
-   "score": 3,
-   "hold": null
-  },
-  {
-   "t": "WOLF",
-   "last": 21.639999389648438,
-   "chg1d": null,
-   "dd20": -0.0652267928191742,
+   "dd20": -0.12851799851954748,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -511,25 +489,47 @@
    "hold": null
   },
   {
-   "t": "SNDK",
-   "last": 92.01000213623047,
+   "t": "AAOI",
+   "last": 37.2400016784668,
    "chg1d": null,
-   "dd20": -0.1019909920126657,
+   "dd20": -0.14977163636667667,
    "blood": false,
    "deep20": false,
    "stale": true,
-   "score": 2,
+   "score": 4,
    "hold": null
   },
   {
-   "t": "LITE",
-   "last": 630.4400024414062,
+   "t": "WOLF",
+   "last": 29.579999923706055,
    "chg1d": null,
    "dd20": 0.0,
    "blood": false,
    "deep20": false,
    "stale": true,
-   "score": 2,
+   "score": 5,
+   "hold": null
+  },
+  {
+   "t": "SNDK",
+   "last": 96.55000305175781,
+   "chg1d": null,
+   "dd20": -0.057681008057030914,
+   "blood": false,
+   "deep20": false,
+   "stale": true,
+   "score": 3,
+   "hold": null
+  },
+  {
+   "t": "LITE",
+   "last": 699.4199829101562,
+   "chg1d": null,
+   "dd20": 0.0,
+   "blood": false,
+   "deep20": false,
+   "stale": true,
+   "score": 3,
    "hold": null
   },
   {
@@ -545,9 +545,9 @@
   },
   {
    "t": "PLTR",
-   "last": 182.9600067138672,
+   "last": 194.8000030517578,
    "chg1d": null,
-   "dd20": -0.028926261038750845,
+   "dd20": 0.0,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -556,9 +556,9 @@
   },
   {
    "t": "SNOW",
-   "last": 280.8399963378906,
+   "last": 285.04998779296875,
    "chg1d": null,
-   "dd20": -0.06299214201894365,
+   "dd20": -0.048945727238710046,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -567,20 +567,20 @@
   },
   {
    "t": "CEG",
-   "last": 252.0,
+   "last": 268.0299987792969,
    "chg1d": null,
-   "dd20": -0.0599470544453069,
+   "dd20": 0.0,
    "blood": false,
    "deep20": false,
    "stale": true,
-   "score": 2,
+   "score": 3,
    "hold": null
   },
   {
    "t": "IONQ",
-   "last": 29.969999313354492,
+   "last": 33.04999923706055,
    "chg1d": null,
-   "dd20": -0.13481524707213166,
+   "dd20": -0.045900698054372246,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -589,9 +589,9 @@
   },
   {
    "t": "MRNA",
-   "last": 220.8300018310547,
+   "last": 242.0500030517578,
    "chg1d": null,
-   "dd20": -0.1453617039671078,
+   "dd20": -0.0632377826941638,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -600,9 +600,9 @@
   },
   {
    "t": "APP",
-   "last": 448.2099914550781,
+   "last": 450.0799865722656,
    "chg1d": null,
-   "dd20": -0.0007134580186156647,
+   "dd20": 0.0,
    "blood": false,
    "deep20": false,
    "stale": true,
@@ -613,10 +613,10 @@
  "context": {
   "vix": 20.38,
   "tnx": 4.971,
-  "move": 86.6,
+  "move": 87.8,
   "oas": 3.89,
   "blood": 0,
-  "deep20": 2,
+  "deep20": 0,
   "stale_names": [
    "NVDA",
    "MSFT",
@@ -629,7 +629,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-18 14:05 HKT",
- "updated": 1797573937691,
+ "as_of": "12-18 14:35 HKT",
+ "updated": 1797575751501,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
