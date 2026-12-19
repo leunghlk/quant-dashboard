@@ -1,14 +1,12 @@
 {
  "version": 2,
- "level": "YEL",
+ "level": "GREEN",
  "level_since": null,
  "streak": {
-  "yel": 2,
+  "yel": 0,
   "red": 0
  },
- "reasons": [
-  "HY OAS 3.71（5日 -0.05）"
- ],
+ "reasons": [],
  "legs": {
   "A": {
    "name": "廣度血",
@@ -28,12 +26,6 @@
    "thr": "≥5.00🟡/≥5.15🔴/<4.95解除",
    "state": "off",
    "detail": "MOVE 87"
-  },
-  "D": {
-   "name": "HY OAS",
-   "val": "3.71（5日 -0.05，2026-12-17）",
-   "thr": "≥3.20 或 5日 +15bp🔴",
-   "state": "Y"
   },
   "E": {
    "name": "POW/QQQ",
@@ -58,13 +50,13 @@
  "tailwind": {
   "c1": false,
   "c2": true,
-  "c3": true,
-  "n": 2,
-  "detail": "oas_offpeak -20bp",
-  "c3_mode": "oas",
+  "c3": false,
+  "n": 1,
+  "detail": "n/a",
+  "c3_mode": "off",
   "crwv_px": 55.51,
   "crwv_sma20": 46.38,
-  "oas_offpeak_bp": -20
+  "oas_offpeak_bp": null
  },
  "vuln_top": [
   {
@@ -614,7 +606,7 @@
   "vix": 17.39,
   "tnx": 4.979,
   "move": 87.0,
-  "oas": 3.71,
+  "oas": null,
   "blood": 0,
   "deep20": 0,
   "stale_names": [
@@ -629,7 +621,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-19 22:17 HKT",
- "updated": 1797689833329,
+ "as_of": "12-19 22:47 HKT",
+ "updated": 1797691644069,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
