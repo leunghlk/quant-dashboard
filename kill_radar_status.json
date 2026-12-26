@@ -3,7 +3,7 @@
  "level": "YEL",
  "level_since": "2026-12-22",
  "streak": {
-  "yel": 212,
+  "yel": 213,
   "red": 41
  },
  "reasons": [
@@ -630,7 +630,7 @@
   ],
   "name_fails": []
  },
- "as_of": "12-26 08:05 HKT",
- "updated": 1798243545892,
+ "as_of": "12-26 08:35 HKT",
+ "updated": 1798245354898,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
