@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 08:15:27 HKT",
+ "generated_at": "2026-12-29 08:17:52 HKT",
  "light": "YELLOW",
  "state": "CALM",
  "yellow_flags": [
@@ -125,10 +125,10 @@
  ],
  "pool_radar": {
   "pool_n": 141,
-  "evaluated": 140,
+  "evaluated": 127,
   "mode": "freshyahoo",
-  "asof": "2026-12-24",
-  "lit_n": 81,
+  "asof": "2026-12-28",
+  "lit_n": 82,
   "lit": [
    {
     "sym": "AAOI",
@@ -140,7 +140,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ACMR",
@@ -151,7 +151,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ADBE",
@@ -161,7 +161,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "AEP",
@@ -171,7 +171,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "AI",
@@ -182,7 +182,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ALAB",
@@ -193,7 +193,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "AMAT",
@@ -203,7 +203,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "AMBA",
@@ -214,18 +214,18 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "AMD",
     "beta63": 3.23,
-    "vol63": 0.97,
+    "vol63": 0.96,
     "mom_turn": false,
     "conds": [
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ANET",
@@ -235,7 +235,7 @@
     "conds": [
      "beta"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "APLD",
@@ -247,7 +247,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "APP",
@@ -257,62 +257,64 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ARM",
     "beta63": 4.6,
-    "vol63": 0.94,
+    "vol63": 0.93,
     "mom_turn": false,
     "conds": [
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ASX",
     "beta63": 3.42,
     "vol63": 1.01,
-    "mom_turn": false,
+    "mom_turn": true,
     "conds": [
      "beta",
-     "vol"
+     "vol",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "AUR",
     "beta63": 3.39,
-    "vol63": 0.73,
+    "vol63": 0.69,
     "mom_turn": true,
     "conds": [
      "beta",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "BBAI",
     "beta63": 3.35,
-    "vol63": 0.88,
-    "mom_turn": false,
+    "vol63": 0.87,
+    "mom_turn": true,
     "conds": [
      "beta",
-     "vol"
+     "vol",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "BE",
     "beta63": 4.73,
-    "vol63": 1.17,
+    "vol63": 1.16,
     "mom_turn": false,
     "conds": [
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CDNS",
@@ -322,7 +324,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CIEN",
@@ -333,7 +335,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CIFR",
@@ -343,7 +345,7 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "COHR",
@@ -354,7 +356,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CORZ",
@@ -365,19 +367,19 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CRDO",
     "beta63": 4.56,
-    "vol63": 1.18,
+    "vol63": 1.17,
     "mom_turn": true,
     "conds": [
      "beta",
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CRM",
@@ -387,7 +389,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "CRWV",
@@ -398,7 +400,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "DELL",
@@ -409,18 +411,18 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ENTG",
     "beta63": 4.09,
-    "vol63": 0.92,
+    "vol63": 0.93,
     "mom_turn": false,
     "conds": [
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ETN",
@@ -430,7 +432,7 @@
     "conds": [
      "beta"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ETR",
@@ -440,7 +442,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "EXC",
@@ -450,7 +452,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "FN",
@@ -461,7 +463,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "GLW",
@@ -471,7 +473,7 @@
     "conds": [
      "beta"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "HPE",
@@ -482,18 +484,18 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "HUT",
     "beta63": 3.44,
-    "vol63": 1.22,
+    "vol63": 1.21,
     "mom_turn": false,
     "conds": [
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "INTC",
@@ -504,7 +506,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "IONQ",
@@ -515,7 +517,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "IREN",
@@ -526,7 +528,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "LEU",
@@ -538,7 +540,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "LITE",
@@ -549,19 +551,19 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "LRCX",
     "beta63": 3.17,
-    "vol63": 0.84,
+    "vol63": 0.85,
     "mom_turn": true,
     "conds": [
      "beta",
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "LTBR",
@@ -572,17 +574,27 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
+   },
+   {
+    "sym": "MELI",
+    "beta63": 0.73,
+    "vol63": 0.47,
+    "mom_turn": true,
+    "conds": [
+     "mom"
+    ],
+    "last": "2026-12-28"
    },
    {
     "sym": "MOD",
     "beta63": 2.21,
-    "vol63": 1.21,
+    "vol63": 1.18,
     "mom_turn": false,
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "MPWR",
@@ -592,7 +604,7 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "MRVL",
@@ -603,7 +615,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "MSFT",
@@ -613,7 +625,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "MU",
@@ -624,18 +636,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
-   },
-   {
-    "sym": "NBIS",
-    "beta63": 5.69,
-    "vol63": 1.26,
-    "mom_turn": false,
-    "conds": [
-     "beta",
-     "vol"
-    ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "NNE",
@@ -647,17 +648,17 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "NOW",
     "beta63": -0.18,
-    "vol63": 0.76,
+    "vol63": 0.75,
     "mom_turn": true,
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "NVDA",
@@ -668,7 +669,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "NVT",
@@ -678,29 +679,31 @@
     "conds": [
      "beta"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "NVTS",
     "beta63": 4.26,
     "vol63": 1.12,
-    "mom_turn": false,
+    "mom_turn": true,
     "conds": [
      "beta",
-     "vol"
+     "vol",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "OKLO",
     "beta63": 3.22,
     "vol63": 0.92,
-    "mom_turn": false,
+    "mom_turn": true,
     "conds": [
      "beta",
-     "vol"
+     "vol",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ONTO",
@@ -712,7 +715,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "ORCL",
@@ -722,18 +725,19 @@
     "conds": [
      "beta"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "POET",
     "beta63": 4.66,
     "vol63": 1.03,
-    "mom_turn": false,
+    "mom_turn": true,
     "conds": [
      "beta",
-     "vol"
+     "vol",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "PONY",
@@ -743,7 +747,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "POWL",
@@ -753,7 +757,7 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "QBTS",
@@ -764,28 +768,28 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "QCOM",
     "beta63": 1.92,
-    "vol63": 0.61,
+    "vol63": 0.59,
     "mom_turn": true,
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "QUBT",
     "beta63": 3.53,
-    "vol63": 0.87,
+    "vol63": 0.88,
     "mom_turn": false,
     "conds": [
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "RGTI",
@@ -796,17 +800,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
-   },
-   {
-    "sym": "RPD",
-    "beta63": 0.15,
-    "vol63": 0.85,
-    "mom_turn": false,
-    "conds": [
-     "vol"
-    ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "SERV",
@@ -817,7 +811,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "SITM",
@@ -828,7 +822,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "SMCI",
@@ -839,7 +833,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "SMR",
@@ -851,7 +845,7 @@
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "SNDK",
@@ -862,7 +856,17 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
+   },
+   {
+    "sym": "SOUN",
+    "beta63": 2.28,
+    "vol63": 0.74,
+    "mom_turn": true,
+    "conds": [
+     "mom"
+    ],
+    "last": "2026-12-28"
    },
    {
     "sym": "STX",
@@ -872,7 +876,7 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "TEM",
@@ -882,7 +886,7 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "TER",
@@ -893,7 +897,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "TSEM",
@@ -904,7 +908,17 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
+   },
+   {
+    "sym": "TSM",
+    "beta63": 1.89,
+    "vol63": 0.61,
+    "mom_turn": true,
+    "conds": [
+     "mom"
+    ],
+    "last": "2026-12-28"
    },
    {
     "sym": "UBER",
@@ -914,7 +928,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "UCTT",
@@ -924,39 +938,41 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "UEC",
     "beta63": 2.65,
     "vol63": 0.79,
-    "mom_turn": false,
+    "mom_turn": true,
     "conds": [
-     "beta"
+     "beta",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "UMC",
     "beta63": 2.1,
-    "vol63": 0.8,
+    "vol63": 0.81,
     "mom_turn": true,
     "conds": [
      "vol",
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "VICR",
     "beta63": 4.42,
     "vol63": 1.07,
-    "mom_turn": false,
+    "mom_turn": true,
     "conds": [
      "beta",
-     "vol"
+     "vol",
+     "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "VRT",
@@ -967,7 +983,7 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "WDAY",
@@ -977,7 +993,7 @@
     "conds": [
      "mom"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "WDC",
@@ -987,7 +1003,7 @@
     "conds": [
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    },
    {
     "sym": "WULF",
@@ -998,57 +1014,66 @@
      "beta",
      "vol"
     ],
-    "last": "2026-12-24"
+    "last": "2026-12-28"
    }
   ],
   "suspect_n": 0,
   "suspect": [],
   "stale_n": 0,
   "stale": [],
-  "missing_n": 1,
+  "missing_n": 14,
   "missing": [
-   "ATKR"
+   "ATKR",
+   "U",
+   "CRWD",
+   "PANW",
+   "ZS",
+   "S",
+   "FTNT",
+   "OKTA",
+   "TENB",
+   "QLYS"
   ],
   "note": "any_mine 係狀態旗（base rate 59%）唔係 trigger；用途＝naked 資格開關＋m2x_lit 止蝕。數據可疑=63日窗內有單日|move|>45%，多數係 split 裂數，唔入亮名"
  },
  "live_ref": {
-  "asof": "2026-12-24",
+  "asof": "2026-12-28",
   "is_completed": true,
   "official_matches": false,
   "values": {
-   "spx": 7430.93017578125,
-   "vix": 14.819999694824219,
-   "vix3m": 18.709999084472656,
-   "vvix": 79.12000274658203,
-   "qqq": 680.8400268554688,
-   "nvda": 141.8300018310547,
-   "hyg": 76.37000274658203,
-   "lqd": 103.04000091552734,
-   "ts_spread": -3.89
+   "spx": 7418.97021484375,
+   "vix": 15.430000305175781,
+   "vix3m": 18.25,
+   "vvix": 78.61000061035156,
+   "qqq": 678.6699829101562,
+   "nvda": 141.85000610351562,
+   "hyg": 76.29000091552734,
+   "lqd": 102.91999816894531,
+   "ts_spread": -2.82
   },
   "chg_vs_official": {
-   "^GSPC": -0.0253,
-   "^VIX": -4.21,
-   "^VIX3M": -1.41,
-   "QQQ": -0.0334,
-   "NVDA": -0.3277
+   "^GSPC": -0.0269,
+   "^VIX": -3.6,
+   "^VIX3M": -1.87,
+   "QQQ": -0.0365,
+   "NVDA": -0.3276
   },
   "canary": {
-   "nvda_live": 141.8300018310547,
-   "vs_sma50_official": -0.3625,
+   "nvda_live": 141.85000610351562,
+   "vs_sma50_official": -0.3624,
    "note": "SMA50 用 10-23 值（未重算）；要收市價企返 50 日線先算金絲雀修復"
   },
   "extended": {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "state": "CALM",
-   "vix": 14.819999694824219,
-   "ts_spread": -3.89,
-   "dd252": -0.0496,
-   "qqq_dd252": -0.1038,
-   "mom20": 0.0345,
+   "vix": 15.430000305175781,
+   "ts_spread": -2.82,
+   "dd252": -0.0512,
+   "qqq_dd252": -0.1066,
+   "mom20": 0.0166,
    "breadth200_stale": 66.7,
    "any2_cnt": 1,
-   "hyg_lqd_20d": 0.0101,
+   "hyg_lqd_20d": 0.0063,
    "f_nvda_brk": true,
    "gap3": false,
    "vixjump": false,
