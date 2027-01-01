@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "inception": "2026-10-25",
  "config": {
   "account_hkd": 700000.0,
@@ -65,13 +65,13 @@
   "realized_pl": 0.0,
   "unrealized_pl": 0.0,
   "equity_pl": 0.0,
-  "vs_tbill": -718.93,
-  "tbill_ref": 718.93,
+  "vs_tbill": -729.5,
+  "tbill_ref": 729.5,
   "rf_ann": 0.043
  },
- "updated_hk": "2027-01-01 23:30",
+ "updated_hk": "2027-01-02 07:55",
  "next_expiry": "2027-01-15",
- "cycle_dte": 14,
+ "cycle_dte": 13,
  "cycle_state": "managed",
  "next_entry": "2027-01-15"
 }
