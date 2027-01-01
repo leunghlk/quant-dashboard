@@ -3,8 +3,8 @@
  "level": "RED",
  "level_since": "2026-12-22",
  "streak": {
-  "yel": 533,
-  "red": 104
+  "yel": 534,
+  "red": 105
  },
  "reasons": [
   "10y 5.20 水平閘 R",
@@ -630,7 +630,7 @@
   ],
   "name_fails": []
  },
- "as_of": "01-02 05:01 HKT",
- "updated": 1798837291440,
+ "as_of": "01-02 05:31 HKT",
+ "updated": 1798839099750,
  "note": "殺倉預警雷達 v2——六腿＋尾聲三確認（2/3=可落注窗口）＋脆弱度旗（顯示唔評分）。E=POW/QQQ 主trigger；C/D 窗A型盲只做 macro 確認；VIX 唔可靠僅顯示。"
 }
